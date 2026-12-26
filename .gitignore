@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.DS_Store
+objectstore_pb2.py
+objectstore_pb2_grpc.py
+/benchmark*.csv

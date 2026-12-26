@@ -7,3 +7,14 @@ __pycache__/
 objectstore_pb2.py
 objectstore_pb2_grpc.py
 /benchmark*.csv
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
